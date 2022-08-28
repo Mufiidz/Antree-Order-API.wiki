@@ -1,7 +1,6 @@
-# Auth Endpoint
 Ini adalah auth endpoint untuk Antree Order API.
 
-## Table of Content
+# Table of Content
 1. [Register](#post-register)
 1. [Login](#post-login)
 
