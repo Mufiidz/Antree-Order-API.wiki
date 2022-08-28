@@ -39,7 +39,7 @@ Response :
 }
 ```
 ***
-### `POST` Login
+## `POST` Login
 
 Endpoint : `api/auth/login` 
 
