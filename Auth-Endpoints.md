@@ -28,13 +28,7 @@ Response :
 {
     "code" : 0,
     "status" : "",
-    "data" : {
-         "id" : "",
-         "name" : "",
-         "username" : "",
-         "createdAt" : date,
-         "updatedAt" : date
-     }
+    "data" : "Berhasil menambahkan {name}"
 }
 ```
 ***
