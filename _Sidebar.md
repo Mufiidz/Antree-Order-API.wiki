@@ -1,0 +1,8 @@
+- [Introduction](home)
+- [Auth Endpoints](Auth-Endpoints)
+  - [Register User](Auth-Endpoints#post-register-user)
+  - [Login User](Auth-Endpoints#post-login-user)
+  - [Register Merchant](Auth-Endpoints#post-register-merchant)
+  - [Login Merchant](Auth-Endpoints#post-login-merchant)
+- [Merchant Endpoints](Merchant-Endpoints)
+  - [All Merchants](Merchant-Endpoints#get-all-merchants)
