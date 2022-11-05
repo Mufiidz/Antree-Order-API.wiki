@@ -1,4 +1,4 @@
-Ini adalah auth endpoint untuk Antree Order API.
+Ini adalah auth endpoint untuk AntreeOrder API.
 
 # Table of Content
 1. [Register User](#post-register-user)
@@ -15,6 +15,14 @@ Header :
 - Content-Type: application/json
 
 Body :
+| Fields   | Tipe Data | Status   | Description   |
+| -------- | --------- | -------- | ------------- |
+| name     | String    | required |
+| username | String    | required |
+| password | String    | required |
+
+<details>
+  <summary>Example</summary>
 
 ```json
 {
@@ -23,6 +31,7 @@ Body :
     "password" : ""
 }
 ```
+</details>
 
 Response :
 
@@ -43,13 +52,21 @@ Header :
 - Content-Type: application/json
 
 Body :
+| Fields   | Tipe Data | Status   | Description   |
+| -------- | --------- | -------- | ------------- |
+| username | String    | required |
+| password | String    | required |
+
+<details>
+  <summary>Example</summary>
 
 ```json
 {
-    "username": "",
-    "password": ""
+    "username" : "",
+    "password" : ""
 }
 ```
+</details>
 
 Response :
 
@@ -61,9 +78,9 @@ Response :
          "id" : "",
          "name" : "",
          "username" : "",
-	 "token" : ""
-         "createdAt" : date,
-         "updatedAt" : date
+         "token" : "",
+         "createdAt" : "date",
+         "updatedAt" : "date"
      }
 }
 ```
@@ -77,6 +94,15 @@ Header :
 - Content-Type: application/json
 
 Body :
+| Fields   | Tipe Data | Status   | Description   |
+| -------- | --------- | -------- | ------------- |
+| name     | String    | required |
+| username | String    | required |
+| description | String | optional |
+| password | String    | required |
+
+<details>
+  <summary>Example</summary>
 
 ```json
 {
@@ -86,6 +112,7 @@ Body :
     "password" : ""
 }
 ```
+</details>
 
 Response :
 
@@ -106,13 +133,21 @@ Header :
 - Content-Type: application/json
 
 Body :
+| Fields   | Tipe Data | Status   | Description   |
+| -------- | --------- | -------- | ------------- |
+| username | String    | required |
+| password | String    | required |
+
+<details>
+  <summary>Example</summary>
 
 ```json
 {
-    "username": "",
-    "password": ""
+    "username" : "",
+    "password" : ""
 }
 ```
+</details>
 
 Response :
 
@@ -125,9 +160,9 @@ Response :
          "name" : "",
          "username" : "",
          "description" : "",
-	 "token" : ""
-         "createdAt" : date,
-         "updatedAt" : date
+         "token" : "",
+         "createdAt" : "date",
+         "updatedAt" : "date"
      }
 }
 ```
