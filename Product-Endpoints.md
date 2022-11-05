@@ -20,8 +20,8 @@ Body :
 | merchantId | String | required |
 | title | String      | required  |
 | category | String | optional | **default**: ""
-| quantity | int | optional | **default**: 1 </br> **minimum**: 1
-| price | int | optional | **default**: 0 </br> **minimum**: 0
+| quantity | int | optional | **default**: 1<br>**minimum**: 1
+| price | int | optional | **default**: 0<br>**minimum**: 0
 
 <details>
   <summary>Example</summary>
@@ -110,8 +110,8 @@ Body :
 | merchantId | String | required |
 | title | String      | required  |
 | category | String | optional | **default**: ""
-| quantity | int | optional | **default**: 1 </br> **minimum**: 1
-| price | int | optional | **default**: 0 </br> **minimum**: 0
+| quantity | int | optional | **default**: 1 <br> **minimum**: 1
+| price | int | optional | **default**: 0 <br> **minimum**: 0
 
 <details>
   <summary>Example</summary>
